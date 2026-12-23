@@ -22,3 +22,6 @@ Ouvrir `src/programme.algo` dans AlgoBox, lancer l'exécution, saisir `n` puis l
 - `n = 3`, notes `12`, `14`, `16` -> moyenne `14`, mention `Bien`.
 - ## Limites
 - Pas de protection explicite contre `n = 0` (division par zéro) ni contre les notes hors `[0, 20]`.
+
+## Limites
+- Pas de protection contre `n = 0` (division par zéro) ni contre les notes hors `[0, 20]`.
