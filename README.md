@@ -16,3 +16,9 @@ Mini-projet de TP guidé réalisé pour pratiquer la gestion de version avec Git
 ## Technologies utilisées
 - AlgoBox (`src/programme.algo`)
 - Git & GitHub
+## Utilisation
+Ouvrir `src/programme.algo` dans AlgoBox, lancer l'exécution, saisir `n` puis les `n` notes.
+## Jeux de tests
+- `n = 3`, notes `12`, `14`, `16` -> moyenne `14`, mention `Bien`.
+- ## Limites
+- Pas de protection explicite contre `n = 0` (division par zéro) ni contre les notes hors `[0, 20]`.
