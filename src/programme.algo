@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Algo>
+    <description texte="Calcul de moyenne et de mention sur N notes" courant="AFFICHER mention"/>
+    <fonction fctactif="NI" fctlibre="" algocvt="NI" fctcariat="NI" totalCA="0" totalCO="0"/>
+    <repere repetat="NI" repcode="10#10#0#100#2#2"/>
+    <item algoitem="VARIABLES" code="100#declarationsvariables">
+        <item algoitem="n EST_DU_TYPE NOMBRE" code="1#NOMBRE#n"/>
+        <item algoitem="i EST_DU_TYPE NOMBRE" code="1#NOMBRE#i"/>
+        <item algoitem="note EST_DU_TYPE NOMBRE" code="1#NOMBRE#note"/>
+        <item algoitem="somme EST_DU_TYPE NOMBRE" code="1#NOMBRE#somme"/>
+        <item algoitem="moyenne EST_DU_TYPE NOMBRE" code="1#NOMBRE#moyenne"/>
+        <item algoitem="mention EST_DU_TYPE CHAINE" code="1#CHAINE#mention"/>
+    </item>
+    <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
+        <item algoitem="LIRE n" code="2#n#pasliste"/>
+        <item algoitem="somme PREND_LA_VALEUR 0" code="5#somme#0#pasliste"/>
+        <item algoitem="POUR i ALLANT_DE 1 A n" code="12#i#1#n">
+            <item algoitem="DEBUT_POUR" code="13#debutpour"/>
+            <item algoitem="LIRE note" code="2#note#pasliste"/>
+            <item algoitem="somme PREND_LA_VALEUR somme + note" code="5#somme#somme + note#pasliste"/>
+            <item algoitem="FIN_POUR" code="14#finpour"/>
+        </item>
+        <item algoitem="moyenne PREND_LA_VALEUR somme / n" code="5#moyenne#somme / n#pasliste"/>
+        <item algoitem="SI (moyenne &gt;= 16) ALORS" code="6#moyenne &gt;= 16">
+            <item algoitem="DEBUT_SI" code="7#debutsi"/>
+            <item algoitem="mention PREND_LA_VALEUR &quot;Tres bien&quot;" code="5#mention#&quot;Tres bien&quot;#pasliste"/>
+            <item algoitem="FIN_SI" code="8#finsi"/>
+            <item algoitem="SINON" code="9#sinon">
+                <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
+                <item algoitem="SI (moyenne &gt;= 14) ALORS" code="6#moyenne &gt;= 14">
+                    <item algoitem="DEBUT_SI" code="7#debutsi"/>
+                    <item algoitem="mention PREND_LA_VALEUR &quot;Bien&quot;" code="5#mention#&quot;Bien&quot;#pasliste"/>
+                    <item algoitem="FIN_SI" code="8#finsi"/>
+                    <item algoitem="SINON" code="9#sinon">
+                        <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
+                        <item algoitem="SI (moyenne &gt;= 12) ALORS" code="6#moyenne &gt;= 12">
+                            <item algoitem="DEBUT_SI" code="7#debutsi"/>
+                            <item algoitem="mention PREND_LA_VALEUR &quot;Assez bien&quot;" code="5#mention#&quot;Assez bien&quot;#pasliste"/>
+                            <item algoitem="FIN_SI" code="8#finsi"/>
+                            <item algoitem="SINON" code="9#sinon">
+                                <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
+                                <item algoitem="SI (moyenne &gt;= 10) ALORS" code="6#moyenne &gt;= 10">
+                                    <item algoitem="DEBUT_SI" code="7#debutsi"/>
+                                    <item algoitem="mention PREND_LA_VALEUR &quot;Passable&quot;" code="5#mention#&quot;Passable&quot;#pasliste"/>
+                                    <item algoitem="FIN_SI" code="8#finsi"/>
+                                    <item algoitem="SINON" code="9#sinon">
+                                        <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
+                                        <item algoitem="mention PREND_LA_VALEUR &quot;Insuffisant&quot;" code="5#mention#&quot;Insuffisant&quot;#pasliste"/>
+                                        <item algoitem="FIN_SINON" code="11#finsinon"/>
+                                    </item>
+                                </item>
+                                <item algoitem="FIN_SINON" code="11#finsinon"/>
+                            </item>
+                        </item>
+                        <item algoitem="FIN_SINON" code="11#finsinon"/>
+                    </item>
+                </item>
+                <item algoitem="FIN_SINON" code="11#finsinon"/>
+            </item>
+        </item>
+        <item algoitem="AFFICHER &quot;Moyenne : &quot;" code="4#Moyenne : #0"/>
+        <item algoitem="AFFICHER moyenne" code="3#moyenne#1#pasliste"/>
+        <item algoitem="AFFICHER &quot;Mention : &quot;" code="4#Mention : #0"/>
+        <item algoitem="AFFICHER mention" code="3#mention#1#pasliste"/>
+    </item>
+    <item algoitem="FIN_ALGORITHME" code="102#finalgo"/>
+</Algo>
