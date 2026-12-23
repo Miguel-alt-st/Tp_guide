@@ -25,3 +25,6 @@ Ouvrir `src/programme.algo` dans AlgoBox, lancer l'exécution, saisir `n` puis l
 
 ## Limites
 - Pas de protection contre `n = 0` (division par zéro) ni contre les notes hors `[0, 20]`.
+
+## Auteur
+Miguel OGOUSSAN — EPF Troyes (TP Guidé).
